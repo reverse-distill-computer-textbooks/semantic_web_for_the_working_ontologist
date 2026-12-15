@@ -1,0 +1,87 @@
+[
+  {
+    "file": "docs/start.md",
+    "title": "Start here",
+    "part": "Guide"
+  },
+  {
+    "file": "docs/01.md",
+    "title": "1. Web of meaning",
+    "part": "2008 edition · Chapters"
+  },
+  {
+    "file": "docs/02.md",
+    "title": "2. Models as contracts",
+    "part": "2008 edition · Chapters"
+  },
+  {
+    "file": "docs/03.md",
+    "title": "3. RDF as the data layer",
+    "part": "2008 edition · Chapters"
+  },
+  {
+    "file": "docs/04.md",
+    "title": "4. Putting the pieces together",
+    "part": "2008 edition · Chapters"
+  },
+  {
+    "file": "docs/05.md",
+    "title": "5. Entailment over RDF",
+    "part": "2008 edition · Chapters"
+  },
+  {
+    "file": "docs/06.md",
+    "title": "6. Modeling with RDFS",
+    "part": "2008 edition · Chapters"
+  },
+  {
+    "file": "docs/07.md",
+    "title": "7. Beyond the RDFS core",
+    "part": "2008 edition · Chapters"
+  },
+  {
+    "file": "docs/08.md",
+    "title": "8. Vocabulary case studies",
+    "part": "2008 edition · Chapters"
+  },
+  {
+    "file": "docs/09.md",
+    "title": "9. OWL restrictions in practice",
+    "part": "2008 edition · Chapters"
+  },
+  {
+    "file": "docs/10.md",
+    "title": "10. Classes, identity, and counting",
+    "part": "2008 edition · Chapters"
+  },
+  {
+    "file": "docs/11.md",
+    "title": "11. OWL across institutional models",
+    "part": "2008 edition · Chapters"
+  },
+  {
+    "file": "docs/12.md",
+    "title": "12. Testing ontology design choices",
+    "part": "2008 edition · Chapters"
+  },
+  {
+    "file": "docs/13.md",
+    "title": "13. OWL language levels and reasoning tradeoffs",
+    "part": "2008 edition · Chapters"
+  },
+  {
+    "file": "docs/14.md",
+    "title": "14. From constructs to working models",
+    "part": "2008 edition · Chapters"
+  },
+  {
+    "file": "docs/appendix-a.md",
+    "title": "Appendix. Modeling questions and answers",
+    "part": "2008 edition · Appendix"
+  },
+  {
+    "file": "docs/review.md",
+    "title": "Cross-chapter review",
+    "part": "Guide"
+  }
+]
